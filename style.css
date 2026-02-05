@@ -231,7 +231,10 @@ html, body{
   padding-left: 15px;
 }
 .hero-section .invite-btn{
-  margin-left: 70px;
+   display: block;
+   margin:0px auto;
+   width: 200px;
+  
 }
 .why-tittle{
   text-align: center;
@@ -241,17 +244,17 @@ html, body{
   font-size: 15px;
 }
 .why-icon{
-  margin-left: 110px;
+  display: block;
+  margin: 0 auto;
 }
 .article-title{
   text-align: center;
 }
 .footer-brand{
-  margin-left: 70px;
-  margin-bottom: -20px;
+  justify-content: center;
 }
 .footer-section .icons{
-  margin-left: 80px;
+  justify-content: center;
 }
 .footer-link a{
   line-height: 1.6px;
@@ -264,11 +267,13 @@ html, body{
   margin-top: -30px;
 }
 .footer-section .invite-btn{
-  display: inline-block;
-  margin-left: 95px;
-  margin-top: 10px;
+  display:block;
+  margin: 0 auto;
+  width: 240px;
 }
 .footer-section p{
   text-align: center;
+  margin: 0%;
+  padding-bottom: 20px;
 }
 }
