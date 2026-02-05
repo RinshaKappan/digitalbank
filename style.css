@@ -1,0 +1,274 @@
+*{
+  font-family:'Public Sans',sans-serif;
+}
+html, body{
+  overflow-x: hidden;
+}
+
+:root {
+  --dark-blue:  hsl(233, 26%, 24%);
+  --text-gray:hsl(233, 8%, 62%);
+  --green: hsl(136, 64%, 51%);
+  --blue: hsl(192, 69%, 51%);
+}
+
+/* navbar */
+.navbar{
+  position: relative;
+  z-index: 10;
+}
+.navbar .nav-link {
+  position: relative;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-gray);
+  padding: 6px 0;
+}
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(170deg ,var(--green),var(--blue));
+  transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after{
+  width: 100%;
+}
+
+.navbar .nav-link:hover {
+  color:hsl(233, 26%, 24%);
+}
+.invite-btn {
+  padding: 10px 26px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(170deg ,var(--green),var(--blue));
+  border: none;
+}
+
+.invite-btn:hover {
+  opacity: 0.8;
+}
+.navbar-toggler-icon {
+  filter: brightness(0);
+}
+
+/* hero section */
+.hero-section{
+  position: relative;
+  background: white;
+  padding-bottom: 300px;
+}
+.hero-phone{
+  position: absolute;
+  top: -60px;
+  right: -120px;
+  height: 620px;
+  z-index: 5;
+}
+.img-hero{
+  position: absolute;
+  top: -180px;
+  right: -380px;
+  width: 900px;
+  height: 900px;
+  background: url(/images/bg-intro-desktop.svg) no-repeat;
+  background-size: contain;
+  z-index: 1;
+}
+.hero-section h1{
+  color: var(--dark-blue);
+  font-weight: 400;
+  padding-top: 80px;
+}
+.hero-section p {
+  margin: 5px 0;
+  color: var(--text-gray);
+  max-width: 420px;
+}
+
+
+
+/* featur section */
+.why-section{
+  background:hsl(220, 16%, 96%);
+  padding: 160px 0px 80px;
+  margin-top: -120px;
+  position: relative;
+  z-index: 1;
+}
+.why-tittle{
+   font-size: 38px;
+   font-weight: 400;
+   color: var(--dark-blue);
+   margin-bottom: 20px;
+}
+.why-text{
+  color: var(--text-gray);
+  font-size:18px;
+  line-height: 1.7;
+}
+.why-card h5{
+  color: var(--dark-blue);
+  margin-top: 32px;
+  font-size: 18px;
+  font-weight: 400;
+  
+}
+.why-card p{
+  color: var(--text-gray);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.why-icon{
+  width: 72px;
+  height: 72px;
+}
+.why-icon img {
+  width: 90%;
+}
+
+/* article-section */
+.article-section{
+  background: hsl(0, 0%, 98%);
+  padding: 100px 0px;
+}
+.article-title{
+  margin-bottom: 50px;
+  color: var(--dark-blue);
+  font-size: 38px;
+  font-weight:300;
+}
+.card{
+  border: 0px solid white;
+}
+.card-text1{
+  color: var(--text-gray);
+  font-size: 13px;
+
+}
+.card-title{
+  color: var(--dark-blue);
+  font-weight: 400;
+}
+.card-text{
+  color: var(--text-gray);
+  font-size: 15px;
+}
+
+/* footer */
+.footer-section{
+  background: var(--dark-blue);
+}
+.footer-brand{
+  margin-top: 40px;
+}
+.footer-section i{
+  color: #fff;
+}
+.footer-link a{
+  color: white;
+  font-size: 14px;
+  line-height: 2.6;
+}
+.footer-section .invite-btn{
+  margin-top:40px;
+  margin-left: 150px;
+}
+.footer-section p{
+  color: var(--text-gray);
+  margin-left: 90px;
+  font-size: 14px;
+}
+
+@media all and (max-width:767px){
+  .hero-section{
+  position: relative;
+  background: white;
+  padding-bottom: 200px;
+}
+  .img-hero{
+  position: absolute;
+  top: -90px;
+  right: -10px;
+  width: 400px;
+  height: 100%;
+  background:url(/images/bg-intro-mobile.svg) no-repeat;
+  background-size: contain;
+  z-index: 1;
+}
+.hero-phone{
+  position: absolute;
+  width: 90%;
+  top: -120px;
+  right: 20px;
+  height: 420px;
+  z-index: 5;
+}
+.hero-section h1{
+  color: var(--dark-blue);
+  font-weight: 400;
+  padding-top: 300px;
+  padding-left: 10px;
+  text-align: center;
+}
+.hero-section p {
+  margin: 5px 0;
+  color: var(--text-gray);
+  max-width: 420px;
+  text-align: center;
+  font-size: 14px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+}
+.hero-section .a{
+  padding-left: 15px;
+}
+.hero-section .invite-btn{
+  margin-left: 70px;
+}
+.why-tittle{
+  text-align: center;
+}
+.why-text{
+  text-align: center;
+  font-size: 15px;
+}
+.why-icon{
+  margin-left: 110px;
+}
+.article-title{
+  text-align: center;
+}
+.footer-brand{
+  margin-left: 70px;
+  margin-bottom: -20px;
+}
+.footer-section .icons{
+  margin-left: 80px;
+}
+.footer-link a{
+  line-height: 1.6px;
+}
+.footer-section li{
+  text-align: center;
+  margin-bottom: 10px;
+}
+.footer-section ul{
+  margin-top: -30px;
+}
+.footer-section .invite-btn{
+  display: inline-block;
+  margin-left: 95px;
+  margin-top: 10px;
+}
+.footer-section p{
+  text-align: center;
+}
+}
